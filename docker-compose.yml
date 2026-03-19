@@ -1,0 +1,58 @@
+version: '3.8'
+
+services:
+  # Backend API with WebSocket support
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: robolab-backend
+    ports:
+      - "3001:3001"
+    environment:
+      - PORT=3001
+      - CORS_ORIGIN=*
+    volumes:
+      - ./data:/app/data
+    networks:
+      - robolab-network
+    restart: unless-stopped
+    healthcheck:
+      test: [ "CMD", "node", "-e", "require('http').get('http://localhost:3001/health', (r) => {process.exit(r.statusCode === 200 ? 0 : 1)})" ]
+      interval: 30s
+      timeout: 3s
+      retries: 3
+
+  # Public website
+  public-web:
+    build:
+      context: ./public-web
+      dockerfile: Dockerfile
+    container_name: robolab-public
+    ports:
+      - "3000:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    networks:
+      - robolab-network
+    restart: unless-stopped
+
+  # Admin application
+  admin-app:
+    build:
+      context: ./admin-app
+      dockerfile: Dockerfile
+    container_name: robolab-admin
+    ports:
+      - "8080:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    networks:
+      - robolab-network
+    restart: unless-stopped
+
+networks:
+  robolab-network:
+    driver: bridge

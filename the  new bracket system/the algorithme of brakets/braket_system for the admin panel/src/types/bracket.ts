@@ -1,0 +1,45 @@
+export interface Match {
+  team1: string | null;
+  team2: string | null;
+  seed1: number | null;
+  seed2: number | null;
+  isBye: boolean;
+  winner: string | null;
+  winnerSeed: number | null;
+  matchNumber: number;
+  roundIndex?: number;
+  matchIndex?: number;
+  originalIndex?: number;
+  originalSlot?: number;
+  prevMatch1?: Match | null;
+  prevMatch2?: Match | null;
+  prevMatch1Index?: { round: number; match: number } | null;
+  prevMatch2Index?: { round: number; match: number } | null;
+  nextMatchIndex?: { round: number; match: number; slot: 1 | 2 } | null;
+  originalSlot1?: number | null;
+  originalSlot2?: number | null;
+  x?: number;
+  y?: number;
+  width?: number;
+  height?: number;
+}
+
+export interface BracketStructure {
+  totalTeams: number;
+  bracketSize: number;
+  rounds: number;
+  byes: number;
+  firstRoundMatches: number;
+  actualMatches: number;
+}
+
+export interface BracketResult {
+  bracket: Match[][];
+  structure: BracketStructure;
+}
+
+export interface LayoutDimensions {
+  ROUND_WIDTH: number;
+  MATCH_HEIGHT: number;
+  GAP: number;
+}

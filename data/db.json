@@ -1,0 +1,344 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Suiveur"
+    },
+    {
+      "id": 2,
+      "name": "Tout Terrain"
+    }
+  ],
+  "divisions": [
+    {
+      "id": 1,
+      "name": "Junior"
+    },
+    {
+      "id": 2,
+      "name": "Adult"
+    }
+  ],
+  "teams": [
+    {
+      "name": "zefezfezf",
+      "category_id": 1,
+      "division_id": 2,
+      "id": 1,
+      "created_at": "2026-02-06T17:18:04.984Z"
+    },
+    {
+      "name": "zadazdazd",
+      "category_id": 1,
+      "division_id": 2,
+      "id": 2,
+      "created_at": "2026-02-06T17:18:05.012Z"
+    },
+    {
+      "name": "azdazdazd",
+      "category_id": 1,
+      "division_id": 2,
+      "id": 3,
+      "created_at": "2026-02-06T17:18:05.039Z"
+    },
+    {
+      "name": "qsdsqdzqsd",
+      "category_id": 1,
+      "division_id": 2,
+      "id": 4,
+      "created_at": "2026-02-06T17:18:05.068Z"
+    },
+    {
+      "name": "qsdqsdqsd",
+      "category_id": 1,
+      "division_id": 2,
+      "id": 5,
+      "created_at": "2026-02-06T17:18:05.097Z"
+    },
+    {
+      "name": "sqcdsfef",
+      "category_id": 1,
+      "division_id": 2,
+      "id": 6,
+      "created_at": "2026-02-06T17:18:05.123Z"
+    },
+    {
+      "name": "ezffzefergre",
+      "category_id": 1,
+      "division_id": 2,
+      "id": 7,
+      "created_at": "2026-02-06T17:18:05.150Z"
+    },
+    {
+      "name": "cezfazdazd",
+      "category_id": 1,
+      "division_id": 2,
+      "id": 8,
+      "created_at": "2026-02-06T17:18:05.176Z"
+    },
+    {
+      "name": "Team 1",
+      "category_id": 2,
+      "division_id": 2,
+      "id": 9,
+      "created_at": "2026-02-06T17:20:14.128Z"
+    },
+    {
+      "name": "Team 5",
+      "category_id": 2,
+      "division_id": 2,
+      "id": 10,
+      "created_at": "2026-02-06T17:20:14.176Z"
+    },
+    {
+      "name": "Team 7",
+      "category_id": 2,
+      "division_id": 2,
+      "id": 11,
+      "created_at": "2026-02-06T17:20:14.231Z"
+    },
+    {
+      "name": "Team 3",
+      "category_id": 2,
+      "division_id": 2,
+      "id": 12,
+      "created_at": "2026-02-06T17:20:14.274Z"
+    },
+    {
+      "name": "Team 4",
+      "category_id": 2,
+      "division_id": 2,
+      "id": 13,
+      "created_at": "2026-02-06T17:20:14.313Z"
+    },
+    {
+      "name": "Team 8",
+      "category_id": 2,
+      "division_id": 2,
+      "id": 14,
+      "created_at": "2026-02-06T17:20:14.356Z"
+    },
+    {
+      "name": "Team 6",
+      "category_id": 2,
+      "division_id": 2,
+      "id": 15,
+      "created_at": "2026-02-06T17:20:14.392Z"
+    },
+    {
+      "name": "Team 2",
+      "category_id": 2,
+      "division_id": 2,
+      "id": 16,
+      "created_at": "2026-02-06T17:20:14.427Z"
+    },
+    {
+      "name": "Team 9",
+      "category_id": 2,
+      "division_id": 2,
+      "id": 17,
+      "created_at": "2026-02-06T17:20:29.653Z"
+    },
+    {
+      "name": "dzadza",
+      "category_id": 1,
+      "division_id": 2,
+      "id": 18,
+      "created_at": "2026-02-06T17:50:30.997Z"
+    },
+    {
+      "name": "Team 5",
+      "category_id": 1,
+      "division_id": 2,
+      "id": 19,
+      "created_at": "2026-02-06T17:50:31.017Z"
+    },
+    {
+      "name": "Team 7",
+      "category_id": 1,
+      "division_id": 2,
+      "id": 20,
+      "created_at": "2026-02-06T17:50:31.043Z"
+    },
+    {
+      "name": "Team 3",
+      "category_id": 1,
+      "division_id": 2,
+      "id": 21,
+      "created_at": "2026-02-06T17:50:31.064Z"
+    },
+    {
+      "name": "Team 4",
+      "category_id": 1,
+      "division_id": 2,
+      "id": 22,
+      "created_at": "2026-02-06T17:50:31.090Z"
+    },
+    {
+      "name": "adazdzajd /n akzjfazkjd /n dazbda",
+      "category_id": 1,
+      "division_id": 2,
+      "id": 23,
+      "created_at": "2026-02-06T17:50:31.114Z"
+    },
+    {
+      "name": "Team 6",
+      "category_id": 1,
+      "division_id": 2,
+      "id": 24,
+      "created_at": "2026-02-06T17:50:31.143Z"
+    },
+    {
+      "name": "Team 2",
+      "category_id": 1,
+      "division_id": 2,
+      "id": 25,
+      "created_at": "2026-02-06T17:50:31.172Z"
+    },
+    {
+      "name": "zjkefkzef /n fzedaz /n fazdaz",
+      "category_id": 1,
+      "division_id": 2,
+      "id": 26,
+      "created_at": "2026-02-06T18:30:06.820Z"
+    },
+    {
+      "name": "Team 9",
+      "category_id": 1,
+      "division_id": 2,
+      "id": 27,
+      "created_at": "2026-02-06T20:09:08.124Z"
+    },
+    {
+      "name": "Team 10",
+      "category_id": 1,
+      "division_id": 2,
+      "id": 28,
+      "created_at": "2026-02-06T20:09:26.069Z"
+    },
+    {
+      "name": "jbjhbjhbjb jh",
+      "category_id": 1,
+      "division_id": 2,
+      "id": 29,
+      "created_at": "2026-02-06T21:46:34.436Z"
+    },
+    {
+      "name": "Team 11",
+      "category_id": 1,
+      "division_id": 2,
+      "id": 30,
+      "created_at": "2026-02-06T22:26:04.544Z"
+    },
+    {
+      "name": "Team 12",
+      "category_id": 1,
+      "division_id": 2,
+      "id": 31,
+      "created_at": "2026-02-06T22:26:45.637Z"
+    },
+    {
+      "name": "Team 8",
+      "category_id": 1,
+      "division_id": 2,
+      "id": 32,
+      "created_at": "2026-02-07T11:04:27.454Z"
+    }
+  ],
+  "matches": [
+    {
+      "category_id": 1,
+      "division_id": 2,
+      "bracket_id": null,
+      "round_name": "Round 1",
+      "round_number": 1,
+      "match_number": 1,
+      "team1_id": "29",
+      "team2_id": "32",
+      "status": "completed",
+      "id": 1,
+      "created_at": "2026-02-07T11:04:27.475Z",
+      "winner_id": 29
+    },
+    {
+      "category_id": 1,
+      "division_id": 2,
+      "bracket_id": null,
+      "round_name": "Round 1",
+      "round_number": 1,
+      "match_number": 2,
+      "team1_id": "22",
+      "team2_id": "19",
+      "status": "pending",
+      "id": 2,
+      "created_at": "2026-02-07T11:04:27.475Z"
+    },
+    {
+      "category_id": 1,
+      "division_id": 2,
+      "bracket_id": null,
+      "round_name": "Round 1",
+      "round_number": 1,
+      "match_number": 3,
+      "team1_id": "25",
+      "team2_id": "20",
+      "status": "pending",
+      "id": 3,
+      "created_at": "2026-02-07T11:04:27.475Z"
+    },
+    {
+      "category_id": 1,
+      "division_id": 2,
+      "bracket_id": null,
+      "round_name": "Round 1",
+      "round_number": 1,
+      "match_number": 4,
+      "team1_id": "21",
+      "team2_id": "24",
+      "status": "pending",
+      "id": 4,
+      "created_at": "2026-02-07T11:04:27.475Z"
+    },
+    {
+      "category_id": 1,
+      "division_id": 2,
+      "bracket_id": null,
+      "round_name": "Round 2",
+      "round_number": 2,
+      "match_number": 1,
+      "team1_id": 29,
+      "team2_id": null,
+      "status": "completed",
+      "id": 5,
+      "created_at": "2026-02-07T11:04:27.475Z",
+      "winner_id": 29
+    },
+    {
+      "category_id": 1,
+      "division_id": 2,
+      "bracket_id": null,
+      "round_name": "Round 2",
+      "round_number": 2,
+      "match_number": 2,
+      "team1_id": null,
+      "team2_id": null,
+      "status": "pending",
+      "id": 6,
+      "created_at": "2026-02-07T11:04:27.475Z"
+    },
+    {
+      "category_id": 1,
+      "division_id": 2,
+      "bracket_id": null,
+      "round_name": "Round 3",
+      "round_number": 3,
+      "match_number": 1,
+      "team1_id": 29,
+      "team2_id": null,
+      "status": "pending",
+      "id": 7,
+      "created_at": "2026-02-07T11:04:27.475Z"
+    }
+  ],
+  "groups": []
+}
